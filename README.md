@@ -43,17 +43,5 @@ Open the database connection manager class and update the connection string with
 
 ---
 
-## 📝 Evaluation Criteria Met
 
-* **Database Connection**: Establishes a reliable connection to the local MySQL instance.
-* **Full CRUD Lifecycle**: Successfully handles data insertion, data retrieval lists, modifications, and deletions.
-* **Code Architecture**: Maintains clean, organized separation between the UI layout logic and backend data access operations.
-* **Functional GUI**: Employs interactive Swing buttons and action listeners that refresh data dynamically upon every user action.
 
----
-
-## 🔗 Resources
-
-* **Course Instructor:** Engr. Jamie Eduardo Rosal, MSCpE
-* **Reference Repository:** GitHub Java CRUD Sample
-* **Video Reference:** YouTube Live Coding Demo
